@@ -96,6 +96,19 @@ elUtilAction.Action;
 
 ---
 
+## [Actions](https://github.com/nuka9510/el-util-action/wiki/Actions)
+
+* **[sub-select](https://github.com/nuka9510/el-util-action/wiki/Actions#sub-select)**
+* **[check-all](https://github.com/nuka9510/el-util-action/wiki/Actions#check-all)**
+* **[win-open](https://github.com/nuka9510/el-util-action/wiki/Actions#win-open)**
+* **[win-close](https://github.com/nuka9510/el-util-action/wiki/Actions#win-close)**
+* **[number-only](https://github.com/nuka9510/el-util-action/wiki/Actions#number-only)**
+* **[clipboard](https://github.com/nuka9510/el-util-action/wiki/Actions#clipboard)**
+* **[check](https://github.com/nuka9510/el-util-action/wiki/Actions#check)**
+* **[child-close](https://github.com/nuka9510/el-util-action/wiki/Actions#child-close)**
+
+---
+
 ## Example
 
 ```
