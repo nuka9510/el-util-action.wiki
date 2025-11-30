@@ -80,7 +80,6 @@ elUtilAction.Action;
 
 ## [Interfaces](https://github.com/nuka9510/el-util-action/wiki/Interfaces)
 * **[ChildCloseEventDetail](https://github.com/nuka9510/el-util-action/wiki/Interfaces#childcloseeventdetail)**
-* **[plugin](https://github.com/nuka9510/el-util-action/wiki/Interfaces#plugin)**
 
 ---
 
